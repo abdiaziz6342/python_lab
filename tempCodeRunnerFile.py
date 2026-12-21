@@ -1,0 +1,1 @@
+ self.__salary = salary
